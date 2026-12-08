@@ -186,12 +186,12 @@ class RouteLoader
                 $typeName = $param->getType()?->getName();
                 switch (true) {
                     case $param->name == "request":
-                    case $typeName == RequestInterface::class;
-                    case $typeName == ServerRequestInterface::class;
+                    case $typeName == RequestInterface::class:
+                    case $typeName == ServerRequestInterface::class:
                         $arguments[] = $request;
                         break;
-                    case $param->name == "response";
-                    case $typeName == ResponseInterface::class;
+                    case $param->name == "response":
+                    case $typeName == ResponseInterface::class:
                         $arguments[] = $response;
                         break;
                     case array_key_exists($param->name, $args):
